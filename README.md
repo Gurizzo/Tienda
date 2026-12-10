@@ -2,6 +2,26 @@
 
 Tienda online hecha con React: login, registro, catálogo de productos con buscador y carrito de compras que calcula subtotal, IVA (22 %) y total.
 
+## Demo
+
+Las dos versiones recorren las mismas pantallas: Login, lista de productos, buscador, carrito y Registro. Así se puede comparar cómo era sin IA y cómo quedó con IA.
+
+> **Los datos son simulados.** La API original ya no existe, así que para grabar se interceptaron en el navegador las llamadas a la API y se devolvieron productos inventados. El código de las dos versiones no se cambió para esto.
+
+### Sin IA (2020, Create React App)
+
+![Demo de la versión original sin IA](docs/demo-sin-ia.gif)
+
+Descarga: [build estático de la versión original](https://github.com/Gurizzo/Tienda/releases/download/sin-ia/tienda-sin-ia-build.zip) · [Release `sin-ia`](https://github.com/Gurizzo/Tienda/releases/tag/sin-ia)
+
+### Con IA (2026, Vite)
+
+![Demo de la versión actual con IA](docs/demo.gif)
+
+Descarga: [build estático de la versión actual](https://github.com/Gurizzo/Tienda/releases/download/v1.0.0/tienda-v1.0.0-build.zip) · [Release `v1.0.0`](https://github.com/Gurizzo/Tienda/releases/tag/v1.0.0)
+
+Los dos `.zip` traen el build estático: hay que servirlo con un servidor web que devuelva `index.html` para cualquier ruta (por ejemplo `/Registro`).
+
 ## Qué es y en qué contexto se hizo
 
 Es un trabajo de un **taller de front end** que hice con un compañero en **febrero y marzo de 2020**. Es el front end de una tienda que consume una API REST con usuarios (registro y login) y productos.
@@ -68,10 +88,10 @@ npm run preview   # sirve lo compilado en http://localhost:3000
 
 ## Código original (sin IA)
 
-La rama [`codigo-sin-ia-legacy`](https://github.com/Gurizzo/Tienda/tree/codigo-sin-ia-legacy) tiene el código **tal como lo hicimos, sin IA**. Apunta al commit `f601ab4`: lo escrito en 2020 más las actualizaciones automáticas de dependencias que Dependabot propuso en 2020 y 2021. Para ver cómo programaba en ese momento, conviene mirar esa rama.
+La rama [`codigo-sin-ia-legacy`](https://github.com/Gurizzo/Tienda/tree/codigo-sin-ia-legacy) tiene el código **tal como lo hicimos, sin IA**. Apunta al commit `f601ab4`: lo escrito en 2020 más las actualizaciones automáticas de dependencias que Dependabot propuso en 2020 y 2021. Para ver cómo programaba en ese momento, conviene mirar esa rama. Su build está en el Release `sin-ia`.
 
 En la rama por defecto (`master`), los cambios **desde el 10/12/2026 se hicieron con IA** (Claude Code):
 
 - Se pasó de Create React App, que está abandonado, a Vite. Se dejó un solo lockfile y se cerraron las alertas de seguridad de Dependabot ([PR #31](https://github.com/Gurizzo/Tienda/pull/31)).
 - Se quitaron dependencias que no se usaban (axios, react-axios, prop-types y las de Testing Library), y los archivos con JSX pasaron a terminar en `.jsx`.
-- Se reescribió este README. La lógica, las pantallas y el diseño de la app son los originales.
+- Se reescribió este README y se agregaron las demos de las dos versiones. La lógica, las pantallas y el diseño de la app son los originales.
