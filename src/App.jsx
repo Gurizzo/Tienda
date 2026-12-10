@@ -1,9 +1,9 @@
  
 import React, {Component} from 'react';
 //import './App.css';
-import Login from './Component/Login/Login.js';
-import Registro from './Component/Registro/Registro.js';
-import ProductList from './Component/productos/index.js';
+import Login from './Component/Login/Login.jsx';
+import Registro from './Component/Registro/Registro.jsx';
+import ProductList from './Component/productos/index.jsx';
 import {BrowserRouter, Route,Switch} from 'react-router-dom'
 
 export default class App extends Component {

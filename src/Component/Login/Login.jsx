@@ -1,6 +1,6 @@
 import React, {Component} from 'react';
 import {login} from "../Service/Services.js"
-import ProductList from "../productos/index.js"
+import ProductList from "../productos/index.jsx"
 import {Form,Button} from 'react-bootstrap';
 import './Login.css';
 
